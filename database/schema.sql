@@ -11,3 +11,12 @@ CREATE TABLE  IF NOT EXISTS adherents (
    date_inscription DATA NOT NULL DEFAULT (CURRENT_DATE),
    statut ENUM('actif', 'suspendu') DEFAULT 'actif'
 ); 
+
+CREATE TABLE IF NOT EXISTS ouvrages (
+    id INT AUTO_INCREMENT PRIMARY KEY , 
+    titre VARCHAR(100) NOT NULL ,
+    auteur VARCHAR(100) NOT NULL , 
+    ISBN VARCHAR(100) NOT NULL , 
+    annee_publication INT ,
+    nombre_exemplaires INT DEFAULT 0 
+);
