@@ -38,3 +38,14 @@ CREATE TABLE IF NOT EXISTS prets(
     FOREIGN KEY (adherent_id) REFERENCES adherents(id),
     FOREIGN KEY (ouvrage_id) REFERENCES ouvrages(id) 
 );
+
+CREATE TABLE IF NOT EXISTS ouvrage_categories (
+    id INT AUTO_INCREMENT PRIMARY KEY ,
+    ouvrage_id INT NOT NULL ,
+    categorie_id INT NOT NULL,
+
+    FOREIGN KEY (ouvrage_id) REFERENCES ouvrages(id),
+    FOREIGN KEY (categorie_id) REFERENCES categories(id),
+    
+    UNIQUE (ouvrage_id , categorie_id )
+);
