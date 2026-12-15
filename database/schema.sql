@@ -20,3 +20,9 @@ CREATE TABLE IF NOT EXISTS ouvrages (
     annee_publication INT ,
     nombre_exemplaires INT DEFAULT 0 
 );
+
+CREATE TABLE IF NOT EXISTS categories (
+    id INT AUTO_INCREMENT NOT NULL , 
+    libelle VARCHAR(100) NOT NULL ,
+    description_book TEXT 
+)
