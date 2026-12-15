@@ -25,4 +25,16 @@ CREATE TABLE IF NOT EXISTS categories (
     id INT AUTO_INCREMENT NOT NULL , 
     libelle VARCHAR(100) NOT NULL ,
     description_book TEXT 
-)
+); 
+
+CREATE TABLE IF NOT EXISTS prets( 
+    id INT AUTO_INCREMENT PRIMARY KEY ,
+    date_sortie DATE NOT NULL ,
+    date_retour DATE NOT NULL ,
+    date_retour_réelle DATA  ,
+    adherent_id INT ,
+    ouvrage_id INT,
+
+    FOREIGN KEY (adherent_id) REFERENCES adherents(id),
+    FOREIGN KEY (ouvrage_id) REFERENCES ouvrages(id) 
+);
