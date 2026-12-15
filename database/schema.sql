@@ -31,7 +31,7 @@ CREATE TABLE IF NOT EXISTS prets(
     id INT AUTO_INCREMENT PRIMARY KEY ,
     date_sortie DATE NOT NULL ,
     date_retour DATE NOT NULL ,
-    date_retour_réelle DATA  ,
+    date_retour_réelle DATE  ,
     adherent_id INT ,
     ouvrage_id INT,
 
