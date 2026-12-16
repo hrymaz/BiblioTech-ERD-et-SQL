@@ -11,3 +11,16 @@ VALUES
 ('Benali', 'Karim', 'karim@example.com', '0690123456', '2026-06-01'),
 ('Rami', 'Lina', 'lina@example.com', '0601234567', '2026-05-12');
 
+INSERT INTO ouvrages (titre ,auteur ,ISBN ,annee_publication ,nombre_exemplaires )
+VALUES 
+('Clean Code', 'Robert Martin', 'ISBN001', 2008, 5),
+('Atomic Habits', 'James Clear', 'ISBN002', 2018, 8),
+('The Pragmatic Programmer', 'David Thomas', 'ISBN003', 1999, 3),
+('Learning SQL', 'Alan Beaulieu', 'ISBN004', 2020, 6),
+('JavaScript: The Good Parts', 'Douglas Crockford', 'ISBN005', 2008, 4),
+('Eloquent JavaScript', 'Marijn Haverbeke', 'ISBN006', 2018, 7),
+('Python Crash Course', 'Eric Matthes', 'ISBN007', 2019, 6),
+('Deep Work', 'Cal Newport', 'ISBN008', 2016, 6),
+('Design Patterns', 'Erich Gamma', 'ISBN009', 1994, 5),
+('HTML and CSS', 'Jon Duckett', 'ISBN010', 2011, 7);
+
