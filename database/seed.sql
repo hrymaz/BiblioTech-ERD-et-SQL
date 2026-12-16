@@ -24,3 +24,16 @@ VALUES
 ('Design Patterns', 'Erich Gamma', 'ISBN009', 1994, 5),
 ('HTML and CSS', 'Jon Duckett', 'ISBN010', 2011, 7);
 
+INSERT INTO categories (libelle, description_book)
+VALUES 
+('Programmation', 'Livres sur le développement logiciel'),
+('Développement personnel', 'Livres sur les habitudes'),
+('Informatique', 'Livres sur les technologies'),
+('Base de données', 'Livres sur SQL'),
+('Réseaux', 'Livres sur les réseaux informatiques'),
+('Intelligence artificielle', 'Livres sur l IA'),
+('Cybersécurité', 'Livres sur la sécurité informatique'),
+('Entrepreneuriat', 'Livres sur les entreprises'),
+('Web', 'Livres sur le développement web'),
+('Algorithmique', 'Livres sur les algorithmes');
+
