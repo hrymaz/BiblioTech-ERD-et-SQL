@@ -17,3 +17,12 @@ SELECT titre, auteur, ISBN, nombre_exemplaires
 FROM categories
 ORDER BY titre ASC 
 LIMIT 3 ; 
+
+-- 3. Rechercher un ouvrage par son titre. 
+
+SELECT titre, auteur, ISBN, nombre_exemplaires
+FROM ouvrages
+WHERE titre = 'Clean Code';
+
+
+
