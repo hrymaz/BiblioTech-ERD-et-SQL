@@ -10,3 +10,10 @@ FROM adherents
 WHERE statut = 'actif'
 ORDER BY nom ASC 
 LIMIT 10 ; 
+
+-- 2. Afficher les 3 premiers ouvrages par ordre alphabétique.
+
+SELECT titre, auteur, ISBN, nombre_exemplaires 
+FROM categories
+ORDER BY titre ASC 
+LIMIT 3 ; 
