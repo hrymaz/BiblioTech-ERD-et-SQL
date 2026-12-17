@@ -24,5 +24,10 @@ SELECT titre, auteur, ISBN, nombre_exemplaires
 FROM ouvrages
 WHERE titre = 'Clean Code';
 
+-- 4. Afficher les 5 prêts les plus récents. 
 
+SELECT date_sortie, date_retour, date_retour_reelle, adherent_id, ouvrage_id
+FROM prets
+ORDER BY date_sortie DESC
+LIMIT 5 ; 
 
