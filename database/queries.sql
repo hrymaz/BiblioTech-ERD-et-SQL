@@ -43,15 +43,15 @@ AND date_retour < CURDATE();
 SELECT o.titre, c.libelle
 FROM ouvrages o
 INNER JOIN ouvrage_categories oc
-    ON o.id = oc.ouvrage_id INNER JOIN categories c ON oc.categorie_id = c.id;
+    ON o.id = oc.ouvrage_id
+ INNER JOIN categories c ON oc.categorie_id = c.id;
 
 -- 7. Afficher les ouvrages qui n'ont jamais été empruntés. 
 
-SELECT o.id, o.titre, o.auteur
-FROM ouvrages o
-LEFT JOIN prets p
-    ON o.id = p.ouvrage_id
-WHERE p.id IS NULL;
+SELECT o.id , o.titre , o.auteur
+FROM ouvrage o
+LEFT JOIN prets p ON o.id = p.ouvrage_id
+WHERE o.id NOT NULL; 
 
 -- 8. Afficher les adhérents ayant effectué plus d'un prêt.
 
